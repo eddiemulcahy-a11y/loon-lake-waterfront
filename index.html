@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silver Beach Waterfront — 100 Feet of Loon Lake Shoreline</title>
+<meta name="description" content="A rare double waterfront lot on Loon Lake's Silver Beach: approximately 100 feet of shoreline, an oversized cleared homesite, and 60 acres of community forestland at your back door.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,540;0,9..144,640;1,9..144,340&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --lakewater:#17435A;
+    --lakewater-deep:#0F2F40;
+    --shallows:#6FA8BE;
+    --granite:#EFE9DD;
+    --paper:#FBF9F4;
+    --ponderosa:#33422F;
+    --cedar:#A9683C;
+    --ink:#22303A;
+    --tick:#9BB4BF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation:none!important;transition:none!important;}
+  }
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--granite);
+    color:var(--ink);
+    line-height:1.65;
+    font-size:17px;
+  }
+  a:focus-visible, button:focus-visible{
+    outline:3px solid var(--cedar);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    min-height:88vh;
+    display:flex;
+    align-items:flex-end;
+    background:var(--lakewater-deep);
+    isolation:isolate;
+    overflow:hidden;
+  }
+  .hero img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to top, rgba(15,47,64,0.88) 0%, rgba(15,47,64,0.35) 42%, rgba(15,47,64,0.10) 100%);
+    z-index:-1;
+  }
+  .hero-inner{
+    width:min(1080px, 92%);
+    margin:0 auto;
+    padding:4.5rem 0 5.5rem;
+    color:var(--paper);
+    animation:rise 900ms ease-out both;
+  }
+  @keyframes rise{
+    from{opacity:0;transform:translateY(18px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+  .eyebrow{
+    font-size:0.78rem;
+    font-weight:600;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:#CFE2EA;
+    margin-bottom:1rem;
+  }
+  h1{
+    font-family:'Fraunces',serif;
+    font-optical-sizing:auto;
+    font-weight:540;
+    font-size:clamp(2.4rem, 5.6vw, 4.4rem);
+    line-height:1.05;
+    letter-spacing:-0.015em;
+    max-width:16ch;
+  }
+  h1 em{
+    font-style:italic;
+    font-weight:340;
+    color:#BFD9E4;
+  }
+  .hero-sub{
+    margin-top:1.25rem;
+    font-size:clamp(1.02rem, 1.8vw, 1.25rem);
+    color:#E4EDF1;
+    max-width:52ch;
+  }
+  .hero-price{
+    margin-top:1.4rem;
+    font-family:'Fraunces',serif;
+    font-weight:640;
+    font-size:clamp(1.4rem, 2.6vw, 1.9rem);
+    color:#F3E6D3;
+    letter-spacing:0.01em;
+  }
+  .hero-cta{
+    display:inline-block;
+    margin-top:2rem;
+    background:var(--cedar);
+    color:var(--paper);
+    text-decoration:none;
+    font-weight:600;
+    font-size:0.95rem;
+    letter-spacing:0.04em;
+    padding:0.85rem 1.7rem;
+    border-radius:3px;
+    transition:background 180ms ease;
+  }
+  .hero-cta:hover{background:#8F5530;}
+
+  /* ---------- Shoreline ruler (signature) ---------- */
+  .ruler{
+    background:var(--lakewater);
+    color:#D8E7EE;
+    padding:0.9rem 0 1.1rem;
+    overflow:hidden;
+  }
+  .ruler-inner{
+    width:min(1080px, 92%);
+    margin:0 auto;
+  }
+  .ruler-label{
+    font-size:0.72rem;
+    font-weight:600;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    margin-bottom:0.45rem;
+    color:#A9C7D4;
+  }
+  .ruler svg{display:block;width:100%;height:34px;}
+
+  /* ---------- Sections ---------- */
+  section{padding:4.5rem 0;}
+  .wrap{width:min(1080px, 92%);margin:0 auto;}
+  .narrow{width:min(760px, 92%);margin:0 auto;}
+  h2{
+    font-family:'Fraunces',serif;
+    font-weight:540;
+    font-size:clamp(1.7rem, 3.2vw, 2.4rem);
+    line-height:1.15;
+    color:var(--lakewater);
+    margin-bottom:1.4rem;
+    letter-spacing:-0.01em;
+  }
+  .lede{
+    font-size:1.14rem;
+    color:var(--ponderosa);
+  }
+  .narrow p + p{margin-top:1.1rem;}
+  .stat-row{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--tick);
+    border:1px solid var(--tick);
+    margin-top:2.6rem;
+  }
+  .stat{
+    background:var(--paper);
+    padding:1.4rem 1.2rem;
+    text-align:center;
+  }
+  .stat b{
+    display:block;
+    font-family:'Fraunces',serif;
+    font-weight:640;
+    font-size:clamp(1.6rem, 3vw, 2.2rem);
+    color:var(--lakewater);
+    line-height:1.1;
+  }
+  .stat span{
+    font-size:0.82rem;
+    font-weight:500;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:#5A6B60;
+  }
+
+  /* ---------- Gallery ---------- */
+  .gallery{background:var(--paper);}
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:2rem 2rem;
+    margin-top:2.4rem;
+  }
+  figure{
+    display:flex;
+    flex-direction:column;
+  }
+  figure.full{grid-column:1 / -1;}
+  figure img{
+    width:100%;
+    height:auto;
+    display:block;
+    border-radius:4px;
+    box-shadow:0 2px 14px rgba(23,67,90,0.14);
+  }
+  figcaption{
+    margin-top:0.75rem;
+    font-size:0.92rem;
+    color:#4E5D55;
+  }
+  .photo-note{
+    margin-top:0.55rem;
+    font-size:0.88rem;
+    line-height:1.5;
+    background:#F6EDD9;
+    border-left:3px solid var(--cedar);
+    color:#6B4A22;
+    padding:0.6rem 0.85rem;
+    border-radius:0 3px 3px 0;
+  }
+  .photo-note b{color:#59391A;}
+
+  /* ---------- Highlights ---------- */
+  .highlights{background:var(--granite);}
+  .hl-grid{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:0.9rem 2.5rem;
+    margin-top:2rem;
+    list-style:none;
+  }
+  .hl-grid li{
+    position:relative;
+    padding-left:1.7rem;
+    color:var(--ponderosa);
+  }
+  .hl-grid li::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0.52em;
+    width:0.85rem;
+    height:3px;
+    background:var(--cedar);
+  }
+
+  /* ---------- CTA ---------- */
+  .cta{
+    background:var(--lakewater-deep);
+    color:var(--paper);
+    text-align:center;
+  }
+  .cta h2{color:var(--paper);}
+  .cta p{
+    max-width:46ch;
+    margin:0 auto 2rem;
+    color:#C9DBE3;
+  }
+  .cta a.button{
+    display:inline-block;
+    background:var(--cedar);
+    color:var(--paper);
+    text-decoration:none;
+    font-weight:600;
+    padding:0.95rem 2.2rem;
+    border-radius:3px;
+    letter-spacing:0.04em;
+    transition:background 180ms ease;
+  }
+  .cta a.button:hover, .cta button.button:hover{background:#8F5530;}
+
+  /* ---------- Contact form ---------- */
+  .form-card{
+    max-width:620px;
+    margin:0 auto;
+    text-align:left;
+  }
+  .form-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1rem;
+  }
+  .field{margin-bottom:1.1rem;}
+  .field label{
+    display:block;
+    font-size:0.82rem;
+    font-weight:600;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:#A9C7D4;
+    margin-bottom:0.4rem;
+  }
+  .field .optional{
+    text-transform:none;
+    letter-spacing:0;
+    font-weight:400;
+    color:#7E9AA8;
+  }
+  .field input, .field textarea{
+    width:100%;
+    background:rgba(251,249,244,0.06);
+    border:1px solid rgba(111,168,190,0.45);
+    border-radius:3px;
+    padding:0.75rem 0.9rem;
+    color:var(--paper);
+    font-family:'Inter',system-ui,sans-serif;
+    font-size:1rem;
+    line-height:1.4;
+  }
+  .field input:focus, .field textarea:focus{
+    outline:3px solid var(--cedar);
+    outline-offset:1px;
+    border-color:var(--cedar);
+  }
+  .field textarea{resize:vertical;}
+  button.form-submit{
+    width:100%;
+    background:var(--cedar);
+    color:var(--paper);
+    border:none;
+    font-family:'Inter',system-ui,sans-serif;
+    font-weight:600;
+    font-size:1rem;
+    letter-spacing:0.04em;
+    padding:0.95rem 2.2rem;
+    border-radius:3px;
+    cursor:pointer;
+    transition:background 180ms ease;
+  }
+  .form-status{
+    margin-top:0.9rem;
+    text-align:center;
+    font-size:0.95rem;
+    min-height:1.4em;
+    color:#C9DBE3;
+  }
+  .form-status.ok{color:#B9E3C6;}
+  .form-status.err{color:#F2C7A8;}
+  .form-alt{
+    margin-top:1.6rem;
+    text-align:center;
+    font-size:0.95rem;
+    color:#A9C7D4 !important;
+  }
+  .form-alt span{color:#E4EDF1;font-weight:600;white-space:nowrap;}
+
+  footer{
+    background:var(--lakewater-deep);
+    color:#8FAAB6;
+    font-size:0.84rem;
+    text-align:center;
+    padding:1.6rem 1rem 2.2rem;
+    border-top:1px solid rgba(255,255,255,0.08);
+  }
+
+  @media (max-width: 700px){
+    .gallery-grid{grid-template-columns:1fr;}
+    .hl-grid{grid-template-columns:1fr;}
+    .stat-row{grid-template-columns:1fr;}
+    .form-row{grid-template-columns:1fr;}
+    .hero{min-height:72vh;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="images/shoreline-dock-aerial.jpg" alt="Looking down through ponderosa pines to the dock and clear water of Loon Lake" fetchpriority="high">
+  <div class="hero-inner">
+    <p class="eyebrow">Silver Beach · Loon Lake, Washington</p>
+    <h1>One hundred feet of <em>Loon Lake</em> shoreline.</h1>
+    <p class="hero-sub">Two merged waterfront lots. One oversized homesite. A rare chance to build the lakefront retreat you've always envisioned.</p>
+    <p class="hero-price">Offered at $675,000</p>
+    <a class="hero-cta" href="#contact">Inquire about this property</a>
+  </div>
+</header>
+
+<div class="ruler" role="presentation" aria-hidden="true">
+  <div class="ruler-inner">
+    <p class="ruler-label">Approx. shoreline frontage — 100 feet</p>
+    <svg viewBox="0 0 1000 34" preserveAspectRatio="none">
+      <line x1="0" y1="6" x2="1000" y2="6" stroke="#6FA8BE" stroke-width="2"/>
+      <g stroke="#6FA8BE" stroke-width="2">
+        <line x1="1"    y1="6" x2="1"    y2="30"/>
+        <line x1="100"  y1="6" x2="100"  y2="20"/>
+        <line x1="200"  y1="6" x2="200"  y2="20"/>
+        <line x1="300"  y1="6" x2="300"  y2="20"/>
+        <line x1="400"  y1="6" x2="400"  y2="20"/>
+        <line x1="500"  y1="6" x2="500"  y2="26"/>
+        <line x1="600"  y1="6" x2="600"  y2="20"/>
+        <line x1="700"  y1="6" x2="700"  y2="20"/>
+        <line x1="800"  y1="6" x2="800"  y2="20"/>
+        <line x1="900"  y1="6" x2="900"  y2="20"/>
+        <line x1="999"  y1="6" x2="999"  y2="30"/>
+      </g>
+      <text x="6"   y="32" fill="#A9C7D4" font-size="11" font-family="Inter, sans-serif">0'</text>
+      <text x="506" y="32" fill="#A9C7D4" font-size="11" font-family="Inter, sans-serif">50'</text>
+      <text x="968" y="32" fill="#A9C7D4" font-size="11" font-family="Inter, sans-serif">100'</text>
+    </svg>
+  </div>
+</div>
+
+<section>
+  <div class="narrow">
+    <h2>Properties like this rarely become available.</h2>
+    <p class="lede">Created from two combined waterfront lots, this unique property offers approximately 100 feet of prime Loon Lake shoreline — nearly twice the frontage enjoyed by many Loon Lake properties. The oversized homesite provides abundant space for family gatherings, outdoor games, parking, future improvements, and recreation.</p>
+    <p>The shoreline features a beautiful decomposed granite and sandy beach bottom, ideal for swimming, wading, and family water fun. Easy lake access and a gentle shoreline make it a perfect setting for enjoying everything Loon Lake has to offer.</p>
+    <p>What truly sets this property apart is its remarkable sense of openness and privacy. Bordering approximately 60 acres of community-owned forestland, the property enjoys a natural wooded backdrop that helps preserve the peaceful, uncrowded atmosphere that makes Silver Beach so special. The result is a rare combination of waterfront living and woodland serenity, with hiking, exploring, and nature right outside your door.</p>
+    <div class="stat-row">
+      <div class="stat"><b>≈100 ft</b><span>Waterfront frontage</span></div>
+      <div class="stat"><b>2 lots</b><span>Merged oversized homesite</span></div>
+      <div class="stat"><b>60 acres</b><span>Bordering community forestland</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <h2>The property</h2>
+    <div class="gallery-grid">
+
+      <figure class="full">
+        <img src="images/homesite-toward-lake.jpg" alt="The cleared, level homesite looking toward Loon Lake through the pines" loading="lazy">
+        <figcaption>The cleared, oversized homesite — level, open, and ready to build, with the lake just beyond the pines.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/homesite-level-area.jpg" alt="Another view across the level building area of the homesite" loading="lazy">
+        <figcaption>Abundant room for a home, parking, gatherings, and outdoor games.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/deck-lake-view.jpg" alt="View across Loon Lake from the waterside deck on a summer afternoon" loading="lazy">
+        <figcaption>Summer afternoons at the water's edge, looking across Loon Lake.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/waterside-deck-cedar.jpg" alt="Waterside deck with cedar outbuilding at the shoreline" loading="lazy">
+        <figcaption>The waterside deck and cedar outbuilding at the shoreline.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/historic-cabin-from-water.jpg" alt="Earlier photo of the property from the water, showing the original cabin that has since been removed" loading="lazy">
+        <figcaption>The property as seen from the water.</figcaption>
+        <p class="photo-note"><b>Please note:</b> this is an older photo. The original cabin shown here is no longer standing — the homesite has since been cleared and is ready for new construction.</p>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<section class="highlights">
+  <div class="wrap">
+    <h2>Property highlights</h2>
+    <ul class="hl-grid">
+      <li>Approximately 100 feet of waterfront frontage</li>
+      <li>Two merged lots creating an oversized homesite</li>
+      <li>Decomposed granite and sandy beach shoreline</li>
+      <li>Large area for recreation, parking, and future improvements</li>
+      <li>Borders approximately 60 acres of community-owned forestland</li>
+      <li>Hiking and nature access directly from the property</li>
+      <li>Peaceful, uncrowded setting with exceptional privacy</li>
+      <li>One of the last vacant oversized waterfront opportunities on Loon Lake</li>
+    </ul>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Build the lakefront retreat you've always envisioned.</h2>
+    <p>Vacant waterfront lots on Loon Lake are extremely rare. A double-sized lot with 100 feet of shoreline is virtually unheard of. Offered at <strong style="color:#F3E6D3;">$675,000</strong>. Send a note below for details or to arrange a site visit.</p>
+
+    <div class="form-card">
+      <form id="inquiry-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone <span class="optional">(optional)</span></label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="5" required placeholder="I'm interested in the Silver Beach waterfront property..."></textarea>
+        </div>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <input type="hidden" name="_subject" value="Silver Beach Waterfront Inquiry">
+        <button type="submit" class="button form-submit">Send inquiry</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="form-alt">Prefer to talk? Call <span id="ph"></span>.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Silver Beach · Loon Lake, Washington &nbsp;·&nbsp; Approximate measurements; buyer to verify all information.
+</footer>
+
+<script>
+  // Phone assembled at runtime so it isn't scrapeable from raw HTML.
+  (function(){
+    var parts = ['360','910','8975'];
+    var num = '(' + parts[0] + ') ' + parts[1] + '-' + parts[2];
+    var el = document.getElementById('ph');
+    var a = document.createElement('a');
+    a.href = 'tel:+1' + parts.join('');
+    a.textContent = num;
+    a.style.color = 'inherit';
+    el.appendChild(a);
+  })();
+
+  // AJAX form submit with inline status.
+  (function(){
+    var form = document.getElementById('inquiry-form');
+    var status = document.getElementById('form-status');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){
+        form.reportValidity();
+        return;
+      }
+      var btn = form.querySelector('.form-submit');
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      status.className = 'form-status';
+      status.textContent = '';
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function(r){
+        if(r.ok){
+          form.reset();
+          status.className = 'form-status ok';
+          status.textContent = 'Thanks — your inquiry was sent. We\'ll be in touch soon.';
+          btn.textContent = 'Send inquiry';
+          btn.disabled = false;
+        } else {
+          throw new Error('bad response');
+        }
+      }).catch(function(){
+        status.className = 'form-status err';
+        status.textContent = 'Something went wrong sending your message. Please try again, or call the number below.';
+        btn.textContent = 'Send inquiry';
+        btn.disabled = false;
+      });
+    });
+  })();
+</script>
+</body>
+</html>
